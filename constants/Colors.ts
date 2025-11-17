@@ -1,0 +1,38 @@
+export const Colors = {
+  light: {
+    background: '#FAFBFC',
+    foreground: '#6B7280',
+    card: '#FFFFFF',
+    cardForeground: '#6B7280',
+    primary: '#8B7CC8',
+    primaryForeground: '#FFFFFF',
+    secondary: '#FF9B8A',
+    secondaryForeground: '#FFFFFF',
+    accent: '#A8E6CF',
+    accentForeground: '#374151',
+    muted: '#F3F4F6',
+    mutedForeground: '#6B7280',
+    border: '#E5E7EB',
+    destructive: '#EF4444',
+    destructiveForeground: '#FAFAFA',
+  },
+  dark: {
+    background: '#0F172A',
+    foreground: '#F8FAFC',
+    card: '#0F172A',
+    cardForeground: '#F8FAFC',
+    primary: '#8B7CC8',
+    primaryForeground: '#FFFFFF',
+    secondary: '#FF9B8A',
+    secondaryForeground: '#FFFFFF',
+    accent: '#A8E6CF',
+    accentForeground: '#374151',
+    muted: '#1E293B',
+    mutedForeground: '#94A3B8',
+    border: '#1E293B',
+    destructive: '#7F1D1D',
+    destructiveForeground: '#F8FAFC',
+  },
+};
+
+export type ColorScheme = keyof typeof Colors;
